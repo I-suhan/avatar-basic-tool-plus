@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+node_modules/
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.abt-project
